@@ -1,44 +1,116 @@
-<h2 align="center">Hi, I'm Hernan (hz) 👋</h2>
-<p align="center">
-  Systems Engineering student at <b>UNSA</b> (Arequipa, Peru) · Full-stack & backend developer in the making<br/>
-  <sub>Open to internship / junior developer opportunities</sub>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
+  <img alt="Hernan Choquehuanca — Full-stack & backend developer" src="./assets/header-dark.svg" width="100%">
+</picture>
+
+<br/>
 
 <p align="center">
-  <a href="https://linkedin.com/in/hz07s"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://github.com/hz07s?tab=repositories"><img src="https://img.shields.io/badge/Repositories-24292e?style=flat-square&logo=github&logoColor=white" alt="Repositories"/></a>
+  <a href="https://linkedin.com/in/hz07s"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
+  &nbsp;
+  <img alt="Status" src="https://img.shields.io/badge/Open_to-Internships_·_Junior_roles-2f3542?style=flat-square">
 </p>
 
----
+## About
 
-### 🛠️ Tech stack
+I am a Systems Engineering student at the **Universidad Nacional de San Agustín (UNSA)** in Arequipa, Peru. I build web applications end to end, from relational data models and REST APIs to React and Angular interfaces, and I enjoy writing the tooling that makes repetitive work disappear.
 
-<p>
-  <b>Languages</b><br/>
-  <img src="https://skillicons.dev/icons?i=python,ts,js,java,kotlin,c,cpp&perline=10" alt="Languages"/>
-</p>
-<p>
-  <b>Frameworks</b><br/>
-  <img src="https://skillicons.dev/icons?i=nestjs,react,angular,django,flask,nodejs,express,tailwind&perline=10" alt="Frameworks"/>
-</p>
-<p>
-  <b>Data & tools</b><br/>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,rabbitmq,docker,git,linux,latex&perline=10" alt="Data and tools"/>
-</p>
+I care about software that is **correct, tested and easy to run**: reproducible setups, clear documentation and decisions that are written down.
 
-### 🚀 Featured projects
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <b>Backend</b><br/>
+      <sub>REST APIs with NestJS, Django and Flask; relational modeling with PostgreSQL and MySQL; messaging with RabbitMQ.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <b>Frontend</b><br/>
+      <sub>Single-page applications with React and Angular in TypeScript, tested with Vitest.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <b>Tooling &amp; quality</b><br/>
+      <sub>Python automation, Docker-based environments, automated testing and software quality evaluation (ISO/IEC 9126).</sub>
+    </td>
+  </tr>
+</table>
 
-| Project | What it is | Stack |
-|---|---|---|
-| [**CompuMundo**](https://github.com/hz07s/CompuMundo) | Library management system (MVP): monorepo with authentication and catalog, deployed on Railway + Vercel | NestJS · React 19 · TypeORM · PostgreSQL · Jest/Vitest |
-| [**pdf2md-kit**](https://github.com/hz07s/pdf2md-kit) | Converts folders of PDFs to Markdown without losing information: layout analysis, tables, LaTeX formulas and automatic OCR for scanned pages, then verifies the output | Python · Docling · PyMuPDF · EasyOCR |
-| [**whisper-local-transcriber**](https://github.com/hz07s/whisper-local-transcriber) | Reusable tool to transcribe audio 100% locally; no external APIs, audio never leaves your machine | Python · Whisper · ffmpeg |
-| [**beancount-eval**](https://github.com/hz07s/beancount-eval-9126-epis-unsa) | Software quality evaluation of Beancount 3.2.3 under ISO/IEC 9126 (25 metrics), with reproducible setup | Python · Quality metrics |
-| [**sistema-reservas-vdmpp**](https://github.com/hz07s/sistema-reservas-vdmpp) | Ticket booking system formally specified in VDM++ and model-checked with UPPAAL so double-booking is impossible by design | VDM++ · UPPAAL |
-| [**flask-rpc-app**](https://github.com/hz07s/flask-rpc-app) | RPC over a message queue: Flask web service + background worker, deployed on Render | Python · Flask · RabbitMQ |
+## Technologies
 
-### 📚 Currently
+<table>
+  <tr>
+    <td width="130"><sub><b>LANGUAGES</b></sub></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,ts,js,java,kotlin,c,cpp&theme=light">
+        <img alt="Python, TypeScript, JavaScript, Java, Kotlin, C, C++" src="https://skillicons.dev/icons?i=python,ts,js,java,kotlin,c,cpp&theme=dark" height="40">
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td><sub><b>FRAMEWORKS</b></sub></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nestjs,nodejs,express,django,flask,react,angular,tailwind&theme=light">
+        <img alt="NestJS, Node.js, Express, Django, Flask, React, Angular, Tailwind CSS" src="https://skillicons.dev/icons?i=nestjs,nodejs,express,django,flask,react,angular,tailwind&theme=dark" height="40">
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td><sub><b>DATA &amp; TOOLS</b></sub></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres,mysql,mongodb,rabbitmq,docker,git,linux,latex&theme=light">
+        <img alt="PostgreSQL, MySQL, MongoDB, RabbitMQ, Docker, Git, Linux, LaTeX" src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,rabbitmq,docker,git,linux,latex&theme=dark" height="40">
+      </picture>
+    </td>
+  </tr>
+</table>
 
-- 🎓 Finishing the 2026-B semester at UNSA
-- 🌱 Building production-style full-stack apps (NestJS + React) and tooling with Python
-- 📱 Android development with Kotlin & Jetpack Compose
+## Selected work
+
+<table>
+  <tr>
+    <th align="left" width="28%">Project</th>
+    <th align="left">Description</th>
+    <th align="left" width="26%">Stack</th>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/hz07s/CompuMundo"><b>CompuMundo</b></a></td>
+    <td>Library management platform (MVP) built as a monorepo, with authentication and a book catalog. Deployed on Railway and Vercel.</td>
+    <td><sub>NestJS · React · TypeORM · PostgreSQL · Jest · Vitest</sub></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/hz07s/pdf2md-kit"><b>pdf2md-kit</b></a></td>
+    <td>Batch conversion of PDFs to Markdown without information loss: layout analysis, table reconstruction, LaTeX formulas and automatic OCR for scanned pages, with verification of the output.</td>
+    <td><sub>Python · Docling · PyMuPDF · EasyOCR</sub></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/hz07s/whisper-local-transcriber"><b>whisper-local-transcriber</b></a></td>
+    <td>Reusable tool for fully local audio transcription. No external APIs: audio never leaves the machine.</td>
+    <td><sub>Python · Whisper · ffmpeg</sub></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/hz07s/beancount-eval-9126-epis-unsa"><b>beancount-eval</b></a></td>
+    <td>Quality evaluation of Beancount 3.2.3 under ISO/IEC 9126 across 25 metrics, with a reproducible evaluation environment.</td>
+    <td><sub>Python · Software quality</sub></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/hz07s/sistema-reservas-vdmpp"><b>sistema-reservas-vdmpp</b></a></td>
+    <td>Ticket booking system formally specified in VDM++ and model-checked with UPPAAL, making overselling and double booking impossible by design.</td>
+    <td><sub>VDM++ · UPPAAL · Formal methods</sub></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/hz07s/flask-rpc-app"><b>flask-rpc-app</b></a></td>
+    <td>Remote procedure calls over a message queue: a Flask web service and a background worker, deployed on Render.</td>
+    <td><sub>Python · Flask · RabbitMQ</sub></td>
+  </tr>
+</table>
+
+<p align="right"><sub><a href="https://github.com/hz07s?tab=repositories">All repositories →</a></sub></p>
+
+## Currently
+
+- Completing the 2026-B semester at UNSA.
+- Building production-style full-stack applications with NestJS and React.
+- Developing Android applications with Kotlin and Jetpack Compose.
