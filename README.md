@@ -7,7 +7,7 @@
 <br/>
 
 <p align="center">
-  <a href="https://linkedin.com/in/hz07s"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/hernan-choquehuanca-zapana-301265244/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
   &nbsp;
   <img alt="Status" src="https://img.shields.io/badge/Open_to-Internships_·_Junior_roles-2f3542?style=flat-square">
 </p>
