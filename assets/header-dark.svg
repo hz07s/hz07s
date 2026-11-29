@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Hernan Choquehuanca — Systems Engineering student and software developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#161b26"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7aa2f7"/>
+      <stop offset="1" stop-color="#bb9af7"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#2a3142"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="1"/>
+    </linearGradient>
+    <mask id="dotmask"><rect x="620" y="0" width="580" height="280" fill="url(#fade)"/></mask>
+  </defs>
+
+  <rect width="1200" height="280" rx="14" fill="url(#bg)"/>
+  <rect x="620" y="0" width="580" height="280" fill="url(#dots)" mask="url(#dotmask)"/>
+  <rect x="0.5" y="0.5" width="1199" height="279" rx="14" fill="none" stroke="#2a3142"/>
+
+  <!-- Decorative code brackets -->
+  <g font-family="'Cascadia Code','Fira Code',Consolas,monospace" fill="none" opacity="0.9">
+    <text x="1130" y="186" text-anchor="end" font-size="150" fill="#1f2638">{ }</text>
+  </g>
+
+  <g font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif">
+    <text x="72" y="92" font-size="15" letter-spacing="4" fill="#7aa2f7" font-weight="600">SYSTEMS ENGINEERING · UNSA</text>
+    <text x="70" y="158" font-size="58" font-weight="700" fill="#e6edf3">Hernan Choquehuanca</text>
+    <rect x="72" y="180" width="96" height="4" rx="2" fill="url(#accent)"/>
+    <text x="72" y="222" font-size="21" fill="#9aa4b2">Full-stack &amp; backend developer  ·  Arequipa, Peru</text>
+  </g>
+</svg>
