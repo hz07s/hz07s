@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
-  <img alt="Hernan Choquehuanca — Full-stack & backend developer" src="./assets/header-dark.svg" width="100%">
+  <img alt="Hernan Choquehuanca — QA automation & data analysis" src="./assets/header-dark.svg" width="100%">
 </picture>
 
 <br/>
@@ -9,28 +9,28 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/hernan-choquehuanca-zapana-301265244/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
   &nbsp;
-  <img alt="Status" src="https://img.shields.io/badge/Open_to-Internships_·_Junior_roles-2f3542?style=flat-square">
+  <img alt="Status" src="https://img.shields.io/badge/Open_to-QA_·_Data_internships-2f3542?style=flat-square">
 </p>
 
 ## About
 
-I am a Systems Engineering student at the **Universidad Nacional de San Agustín (UNSA)** in Arequipa, Peru. I build web applications end to end, from relational data models and REST APIs to React and Angular interfaces, and I enjoy writing the tooling that makes repetitive work disappear.
+I am a Systems Engineering student at the **Universidad Nacional de San Agustín (UNSA)** in Arequipa, Peru, focused on **software quality assurance and data analysis**.
 
-I care about software that is **correct, tested and easy to run**: reproducible setups, clear documentation and decisions that are written down.
+I design test cases and automate them with Python, and I turn test results into metrics (failure rate, coverage, trends) so a team can see the real impact of a defect, not only the symptom. Finding the bug is half the job; measuring it and communicating it is the other half.
 
 <table>
   <tr>
     <td width="33%" valign="top">
-      <b>Backend</b><br/>
-      <sub>REST APIs with NestJS, Django and Flask; relational modeling with PostgreSQL and MySQL; messaging with RabbitMQ.</sub>
+      <b>Testing &amp; QA</b><br/>
+      <sub>Test design with equivalence partitioning and boundary values; UI automation with Selenium; unit, integration, API, security and load testing with pytest, Vitest, JMeter and k6; quality evaluation under ISO/IEC 9126.</sub>
     </td>
     <td width="33%" valign="top">
-      <b>Frontend</b><br/>
-      <sub>Single-page applications with React and Angular in TypeScript, tested with Vitest.</sub>
+      <b>Data</b><br/>
+      <sub>Relational modeling and analytical SQL on PostgreSQL, MySQL and SQLite; Python for data loading and automation. Currently learning Power BI.</sub>
     </td>
     <td width="33%" valign="top">
-      <b>Tooling &amp; quality</b><br/>
-      <sub>Python automation, Docker-based environments, automated testing and software quality evaluation (ISO/IEC 9126).</sub>
+      <b>Engineering</b><br/>
+      <sub>I know how the software I test is built: REST APIs with NestJS and Flask, React front ends, Docker environments and CI with GitHub Actions.</sub>
     </td>
   </tr>
 </table>
@@ -42,26 +42,30 @@ I care about software that is **correct, tested and easy to run**: reproducible 
     <td width="130"><sub><b>LANGUAGES</b></sub></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,ts,js,java,kotlin,c,cpp&theme=light">
-        <img alt="Python, TypeScript, JavaScript, Java, Kotlin, C, C++" src="https://skillicons.dev/icons?i=python,ts,js,java,kotlin,c,cpp&theme=dark" height="40">
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,ts,js,java,c,cpp&theme=light">
+        <img alt="Python, TypeScript, JavaScript, Java, C, C++" src="https://skillicons.dev/icons?i=python,ts,js,java,c,cpp&theme=dark" height="40">
       </picture>
     </td>
   </tr>
   <tr>
-    <td><sub><b>FRAMEWORKS</b></sub></td>
-    <td>
-      <picture>
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nestjs,nodejs,express,django,flask,react,angular,tailwind&theme=light">
-        <img alt="NestJS, Node.js, Express, Django, Flask, React, Angular, Tailwind CSS" src="https://skillicons.dev/icons?i=nestjs,nodejs,express,django,flask,react,angular,tailwind&theme=dark" height="40">
-      </picture>
-    </td>
+    <td><sub><b>TESTING</b></sub></td>
+    <td><sub>Selenium WebDriver · pytest · Vitest · Jest · JMeter · k6 · requests · UPPAAL · VDM++</sub></td>
   </tr>
   <tr>
     <td><sub><b>DATA &amp; TOOLS</b></sub></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres,mysql,mongodb,rabbitmq,docker,git,linux,latex&theme=light">
-        <img alt="PostgreSQL, MySQL, MongoDB, RabbitMQ, Docker, Git, Linux, LaTeX" src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,rabbitmq,docker,git,linux,latex&theme=dark" height="40">
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres,mysql,sqlite,docker,githubactions,git,linux&theme=light">
+        <img alt="PostgreSQL, MySQL, SQLite, Docker, GitHub Actions, Git, Linux" src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,docker,githubactions,git,linux&theme=dark" height="40">
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td><sub><b>DEVELOPMENT</b></sub></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nestjs,flask,django,react,angular&theme=light">
+        <img alt="NestJS, Flask, Django, React, Angular" src="https://skillicons.dev/icons?i=nestjs,flask,django,react,angular&theme=dark" height="40">
       </picture>
     </td>
   </tr>
@@ -76,34 +80,34 @@ I care about software that is **correct, tested and easy to run**: reproducible 
     <th align="left" width="26%">Stack</th>
   </tr>
   <tr>
-    <td><a href="https://github.com/hz07s/CompuMundo"><b>CompuMundo</b></a></td>
-    <td>Library management platform (MVP) built as a monorepo, with authentication and a book catalog. Deployed on Railway and Vercel.</td>
-    <td><sub>NestJS · React · TypeORM · PostgreSQL · Jest · Vitest</sub></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/hz07s/pdf2md-kit"><b>pdf2md-kit</b></a></td>
-    <td>Batch conversion of PDFs to Markdown without information loss: layout analysis, table reconstruction, LaTeX formulas and automatic OCR for scanned pages, with verification of the output.</td>
-    <td><sub>Python · Docling · PyMuPDF · EasyOCR</sub></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/hz07s/whisper-local-transcriber"><b>whisper-local-transcriber</b></a></td>
-    <td>Reusable tool for fully local audio transcription. No external APIs: audio never leaves the machine.</td>
-    <td><sub>Python · Whisper · ffmpeg</sub></td>
+    <td><a href="https://github.com/hz07s/qa-insights"><b>qa-insights</b></a></td>
+    <td>End-to-end QA pipeline: 81 automated tests (Selenium E2E with Page Object Model, API and unit) whose results are loaded into SQL to compute pass rate, failures by module and flaky tests. Found 3 real defects in the application under test, including a security issue.</td>
+    <td><sub>Python · Selenium · pytest · SQL · GitHub Actions</sub></td>
   </tr>
   <tr>
     <td><a href="https://github.com/hz07s/beancount-eval-9126-epis-unsa"><b>beancount-eval</b></a></td>
     <td>Quality evaluation of Beancount 3.2.3 under ISO/IEC 9126 across 25 metrics, with a reproducible evaluation environment.</td>
-    <td><sub>Python · Software quality</sub></td>
+    <td><sub>Python · Software quality metrics</sub></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/hz07s/sistema-reservas-vdmpp"><b>sistema-reservas-vdmpp</b></a></td>
-    <td>Ticket booking system formally specified in VDM++ and model-checked with UPPAAL, making overselling and double booking impossible by design.</td>
-    <td><sub>VDM++ · UPPAAL · Formal methods</sub></td>
+    <td><a href="https://github.com/hz07s/LAB_10_PlataformaDeReservasDeCitasMedicas-ConTest"><b>MediResist</b></a></td>
+    <td>Medical appointment booking system whose unit tests cover 100% of the specified equivalence partitions and boundary values. Team project.</td>
+    <td><sub>Python · Flask · pytest</sub></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/hz07s/flask-rpc-app"><b>flask-rpc-app</b></a></td>
-    <td>Remote procedure calls over a message queue: a Flask web service and a background worker, deployed on Render.</td>
-    <td><sub>Python · Flask · RabbitMQ</sub></td>
+    <td><a href="https://github.com/hz07s/Lab08-Integraci-n-Actual-Budget"><b>Actual Budget integration tests</b></a></td>
+    <td>Integration test suite against real server functions of the open-source Actual Budget app: syntactic, semantic and resilience cases on an in-memory database.</td>
+    <td><sub>TypeScript · Vitest · SQLite</sub></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/hz07s/PS_Lab-009"><b>API, security &amp; load testing</b></a></td>
+    <td>Automated functional and security tests for a ticketing REST API, plus load tests with JMeter and k6.</td>
+    <td><sub>Python · requests · JMeter · k6</sub></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/hz07s/CompuMundo"><b>CompuMundo</b></a></td>
+    <td>Library management platform (MVP) built as a monorepo, with authentication, a book catalog and automated tests. Deployed on Railway and Vercel.</td>
+    <td><sub>NestJS · React · PostgreSQL · Jest · Vitest</sub></td>
   </tr>
 </table>
 
@@ -112,5 +116,6 @@ I care about software that is **correct, tested and easy to run**: reproducible 
 ## Currently
 
 - Completing the 2026-B semester at UNSA.
-- Building production-style full-stack applications with NestJS and React.
-- Developing Android applications with Kotlin and Jetpack Compose.
+- Extending [qa-insights](https://github.com/hz07s/qa-insights) with a Power BI quality dashboard.
+- Learning Power BI (Power Query, data modeling, DAX).
+- Preparing for the ISTQB Certified Tester Foundation Level.
